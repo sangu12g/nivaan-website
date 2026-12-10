@@ -105,18 +105,38 @@
   const specVol = document.getElementById('spec-vol');
   const specLoad = document.getElementById('spec-load');
   const boardRadios = document.querySelectorAll('input[name="board-type"]');
-  const previewBox = document.getElementById('preview-box');
+  const previewPhoto = document.getElementById('preview-photo');
+  const previewPlyBadge = document.getElementById('preview-ply-badge');
+  const previewDimsBadge = document.getElementById('preview-dims-badge');
   const previewBoardLabel = document.getElementById('preview-board-label');
   const previewVolLabel = document.getElementById('preview-vol-label');
-  const dimLabelFront = document.getElementById('dim-label-front');
-  const dimLabelSide  = document.getElementById('dim-label-side');
 
-  // Board type stacking-load multipliers (rough estimate for UX purposes)
+  // Board type stacking-load multipliers and preview assets
   const boardData = {
-    '3ply': { name: '3-Ply Single Wall', loadFactor: 1.0 },
-    '5ply': { name: '5-Ply Double Wall', loadFactor: 1.8 },
-    '7ply': { name: '7-Ply Triple Wall', loadFactor: 2.8 },
-    '9ply': { name: '9-Ply Quad Wall',   loadFactor: 4.0 },
+    '3ply': {
+      name: '3-Ply Single Wall',
+      badge: '3-Ply · B-Flute',
+      img: 'images/3ply-standard.jpg',
+      loadFactor: 1.0
+    },
+    '5ply': {
+      name: '5-Ply Double Wall',
+      badge: '5-Ply · BC-Flute',
+      img: 'images/5ply-heavy.jpg',
+      loadFactor: 1.8
+    },
+    '7ply': {
+      name: '7-Ply Triple Wall',
+      badge: '7-Ply · Triple Wall',
+      img: 'images/pallet-boxes.jpg',
+      loadFactor: 2.8
+    },
+    '9ply': {
+      name: '9-Ply Quad Wall',
+      badge: '9-Ply · Quad Wall',
+      img: 'images/pallet-boxes.jpg',
+      loadFactor: 4.0
+    },
   };
   const BASE_LOAD = 200; // kg per m² of base area at 5-ply
 
@@ -125,56 +145,6 @@
       if (r.checked) return r.value;
     }
     return '5ply';
-  }
-
-  function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
-
-  // Normalised size for preview (in px), target is 140px at 300mm
-  const PREVIEW_SCALE = 140 / 300;
-
-  function updatePreviewBoxStyles(L, W, H) {
-    const px = (mm) => Math.round(clamp(mm * PREVIEW_SCALE, 30, 200));
-    const lp = px(L), wp = px(W), hp = px(H);
-    const halfW = wp / 2;
-    const halfH = hp / 2;
-
-    // All 6 faces
-    const front  = previewBox.querySelector('.preview-front');
-    const back   = previewBox.querySelector('.preview-back');
-    const left   = previewBox.querySelector('.preview-left');
-    const right  = previewBox.querySelector('.preview-right');
-    const top    = previewBox.querySelector('.preview-top');
-    const bottom = previewBox.querySelector('.preview-bottom');
-
-    if (!front) return;
-
-    front.style.width = lp + 'px';
-    front.style.height = hp + 'px';
-    front.style.transform = `translateZ(${halfW}px)`;
-
-    back.style.width = lp + 'px';
-    back.style.height = hp + 'px';
-    back.style.transform = `rotateY(180deg) translateZ(${halfW}px)`;
-
-    left.style.width = wp + 'px';
-    left.style.height = hp + 'px';
-    left.style.transform = `rotateY(-90deg) translateZ(${halfW}px)`;
-
-    right.style.width = wp + 'px';
-    right.style.height = hp + 'px';
-    right.style.transform = `rotateY(90deg) translateZ(${halfW}px)`;
-
-    top.style.width = lp + 'px';
-    top.style.height = wp + 'px';
-    top.style.transform = `rotateX(90deg) translateZ(${halfH}px)`;
-
-    bottom.style.width = lp + 'px';
-    bottom.style.height = wp + 'px';
-    bottom.style.transform = `rotateX(-90deg) translateZ(${halfH}px)`;
-
-    // Center the box in preview-scene
-    previewBox.style.marginLeft = `${-lp / 2}px`;
-    previewBox.style.marginTop  = `${-hp / 2}px`;
   }
 
   function updateSpec() {
@@ -192,10 +162,12 @@
     if (specLoad) specLoad.textContent = loadKg + ' kg';
     if (previewBoardLabel) previewBoardLabel.textContent = bd.name;
     if (previewVolLabel)   previewVolLabel.textContent   = volLitres.toFixed(1) + ' L';
-    if (dimLabelFront) dimLabelFront.textContent = `${L}×${H}mm`;
-    if (dimLabelSide)  dimLabelSide.textContent  = `${W}×${H}mm`;
-
-    updatePreviewBoxStyles(L, W, H);
+    if (previewPlyBadge)   previewPlyBadge.textContent   = bd.badge;
+    if (previewDimsBadge)  previewDimsBadge.textContent  = `${L} × ${W} × ${H} mm`;
+    if (previewPhoto) {
+      previewPhoto.src = bd.img;
+      previewPhoto.alt = `${bd.name} corrugated box preview`;
+    }
 
     // Update board option visual
     document.querySelectorAll('.board-option').forEach(opt => {
@@ -212,17 +184,17 @@
   });
   boardRadios.forEach(r => r.addEventListener('change', updateSpec));
 
-  // Pass spec to quote form via hidden field
+  // Pass spec to quote form
   const specToQuote = document.getElementById('spec-to-quote');
   if (specToQuote) {
-    specToQuote.addEventListener('click', (e) => {
+    specToQuote.addEventListener('click', () => {
       const L = specL?.value || '400';
       const W = specW?.value || '300';
       const H = specH?.value || '250';
       const board = getSelectedBoard();
       const bd = boardData[board];
       const detailsField = document.getElementById('f-details');
-      if (detailsField && !detailsField.value) {
+      if (detailsField) {
         detailsField.value = `Custom spec from builder:\nDimensions: ${L} × ${W} × ${H} mm\nBoard Type: ${bd.name}`;
       }
     });
@@ -276,30 +248,6 @@
     });
   }
 
-  /* ---- HERO BOX INTERACTIVE ROTATION on mousemove ---- */
-  const heroSection = document.getElementById('hero');
-  const heroBox = document.getElementById('hero-box');
-  let heroRY = 30;
-
-  if (heroSection && heroBox) {
-    heroSection.addEventListener('mousemove', (e) => {
-      const rect = heroSection.getBoundingClientRect();
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      const dx = (e.clientX - cx) / rect.width;
-      const dy = (e.clientY - cy) / rect.height;
-      const targetRY = 30 + dx * 30;
-      const targetRX = -20 - dy * 15;
-      heroBox.style.transition = 'none';
-      heroBox.style.transform = `translate(-50%, -50%) rotateX(${targetRX}deg) rotateY(${targetRY}deg)`;
-    }, { passive: true });
-
-    heroSection.addEventListener('mouseleave', () => {
-      heroBox.style.transition = 'transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
-      heroBox.style.transform = `translate(-50%, -50%) rotateX(-20deg) rotateY(30deg)`;
-    });
-  }
-
   /* ---- PLY CARD INTERACTION ---- */
   document.querySelectorAll('.ply-card').forEach(card => {
     card.addEventListener('click', () => {
@@ -309,46 +257,50 @@
   });
 
   /* ---- INDUSTRY CARDS colour inheritance fix ---- */
-  // The CSS var(--ind-color) needs numeric parts for rgba usage
-  // We set icon wrap backgrounds inline for simplicity
   document.querySelectorAll('.industry-card').forEach(card => {
-    const color = card.style.getPropertyValue('--ind-color') || '#B87333';
+    const color = card.style.getPropertyValue('--ind-color') || '#A86428';
     const iconWrap = card.querySelector('.industry-icon-wrap');
     if (iconWrap) {
       iconWrap.style.background = color + '18';
     }
   });
 
-  /* ---- PRODUCT CARD HOVER EFFECT ---- */
+  /* ---- PRODUCT CARD HOVER & QUOTE PREFILL ---- */
   document.querySelectorAll('.product-card').forEach(card => {
-    const color = card.dataset.color || '#B87333';
+    const color = card.dataset.color || '#A86428';
     card.addEventListener('mouseenter', () => {
       card.style.borderColor = color + '60';
     });
     card.addEventListener('mouseleave', () => {
       card.style.borderColor = '';
     });
+    card.addEventListener('click', (e) => {
+      const name = card.querySelector('.product-name')?.textContent.trim();
+      const spec = card.querySelector('.product-spec')?.textContent.trim();
+      const detailsField = document.getElementById('f-details');
+      if (detailsField && name) {
+        detailsField.value = `Product inquiry: ${name}${spec ? ` (${spec})` : ''}`;
+      }
+      if (!e.target.closest('a')) {
+        const quoteSection = document.getElementById('quote');
+        if (quoteSection) {
+          const top = quoteSection.getBoundingClientRect().top + window.scrollY - 80;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    });
   });
 
-  /* ---- FADE IN KEYFRAME for success message ---- */
-  const styleTag = document.createElement('style');
-  styleTag.textContent = `
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-  `;
-  document.head.appendChild(styleTag);
-
-  /* ---- INITIAL CALL on load ---- */
-  window.addEventListener('load', () => {
-    // Trigger first frame reveals for elements above fold
+  /* ---- INITIAL CALL on DOM ready ---- */
+  function revealAboveFold() {
     revealEls.forEach(el => {
       const rect = el.getBoundingClientRect();
       if (rect.top < window.innerHeight) {
         el.classList.add('revealed');
       }
     });
-  });
+  }
+  document.addEventListener('DOMContentLoaded', revealAboveFold);
+  window.addEventListener('load', revealAboveFold);
 
 })();

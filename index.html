@@ -6,7 +6,7 @@
   <title>NIVAAN INDUSTRIES | Premium Corrugated Packaging Solutions</title>
   <meta name="description" content="Nivaan Industries — Premium corrugated packaging manufacturer. 3-ply, 5-ply, 7-ply boxes, e-commerce mailers, custom die-cut packaging. ISO 9001:2015 certified. 5M+ boxes monthly.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#B87333">
+  <meta name="theme-color" content="#A86428">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -34,6 +34,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
 </head>
 <body>
 
@@ -45,7 +53,7 @@
     <a href="#hero" class="nav-logo" aria-label="Nivaan Industries Home">
       <div class="logo-mark">
         <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-          <rect width="32" height="32" rx="6" fill="#B87333"/>
+          <rect width="32" height="32" rx="6" fill="#A86428"/>
           <path d="M6 22 L16 10 L26 22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           <path d="M10 22 L16 14 L22 22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.6"/>
         </svg>
@@ -87,19 +95,9 @@
   <!-- Corrugated wave background -->
   <div class="hero-wave-bg" aria-hidden="true">
     <svg class="wave-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
-      <path class="wave-path" d="M0,60 C180,100 360,20 540,60 C720,100 900,20 1080,60 C1260,100 1380,40 1440,60 L1440,120 L0,120 Z" fill="rgba(184,115,51,0.06)"/>
-      <path class="wave-path wave-path-2" d="M0,80 C200,40 400,100 600,80 C800,60 1000,100 1200,80 C1350,65 1420,85 1440,80 L1440,120 L0,120 Z" fill="rgba(23,105,255,0.04)"/>
+      <path class="wave-path" d="M0,60 C180,100 360,20 540,60 C720,100 900,20 1080,60 C1260,100 1380,40 1440,60 L1440,120 L0,120 Z" fill="rgba(168,100,40,0.06)"/>
+      <path class="wave-path wave-path-2" d="M0,80 C200,40 400,100 600,80 C800,60 1000,100 1200,80 C1350,65 1420,85 1440,80 L1440,120 L0,120 Z" fill="rgba(43,91,132,0.05)"/>
     </svg>
-  </div>
-
-  <!-- Floating labels -->
-  <div class="hero-floating-labels" aria-hidden="true">
-    <span class="float-label float-label-1">3-Ply</span>
-    <span class="float-label float-label-2">B-Flute</span>
-    <span class="float-label float-label-3">5-Ply</span>
-    <span class="float-label float-label-4">BC-Flute</span>
-    <span class="float-label float-label-5">E-Flute</span>
-    <span class="float-label float-label-6">ISO 9001</span>
   </div>
 
   <div class="hero-inner">
@@ -122,47 +120,24 @@
         <a href="#quote" class="btn-outline btn-lg">Get a Quote</a>
       </div>
       <div class="hero-badges reveal-up delay-4">
-        <span class="badge"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l1.5 3.5L12 5l-2.5 2.5.5 3.5L7 9.5 4 11l.5-3.5L2 5l3.5-.5L7 1z" fill="#B87333"/></svg> ISO 9001:2015 Certified</span>
+        <span class="badge"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l1.5 3.5L12 5l-2.5 2.5.5 3.5L7 9.5 4 11l.5-3.5L2 5l3.5-.5L7 1z" fill="#A86428"/></svg> ISO 9001:2015 Certified</span>
         <span class="badge">5M+ Monthly Boxes</span>
         <span class="badge">99.8% Quality Pass Rate</span>
       </div>
     </div>
 
-    <!-- 3D Box Illustration -->
-    <div class="hero-visual reveal-scale delay-2" aria-hidden="true">
-      <div class="box-scene">
-        <div class="box-3d" id="hero-box">
-          <div class="box-face box-top"></div>
-          <div class="box-face box-front">
-            <div class="box-label-text">NIVAAN</div>
-            <div class="box-measurement-line h-line"></div>
-            <div class="box-measurement-line v-line"></div>
-          </div>
-          <div class="box-face box-right">
-            <div class="box-flute-lines">
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span>
-            </div>
-          </div>
-          <div class="box-face box-left"></div>
-          <div class="box-face box-bottom"></div>
-          <div class="box-face box-back"></div>
-        </div>
-        <!-- Measurement callouts -->
-        <div class="measure-callout measure-width">
-          <span class="measure-line"></span>
-          <span class="measure-val">400mm</span>
-        </div>
-        <div class="measure-callout measure-height">
-          <span class="measure-line"></span>
-          <span class="measure-val">250mm</span>
-        </div>
-        <!-- Shadow -->
-        <div class="box-shadow-el"></div>
-        <!-- Floating mini boxes -->
-        <div class="mini-box mini-box-1"></div>
-        <div class="mini-box mini-box-2"></div>
-        <div class="mini-box mini-box-3"></div>
+    <!-- Hero Packaging Photo + Floating Spec Labels -->
+    <div class="hero-visual reveal-scale delay-2">
+      <div class="hero-floating-labels" aria-hidden="true">
+        <span class="float-label float-label-1">3-Ply</span>
+        <span class="float-label float-label-2">B-Flute</span>
+        <span class="float-label float-label-3">5-Ply</span>
+        <span class="float-label float-label-4">BC-Flute</span>
+        <span class="float-label float-label-5">E-Flute</span>
+        <span class="float-label float-label-6">ISO 9001</span>
+      </div>
+      <div class="hero-photo-frame">
+        <img src="images/hero-boxes.jpg" alt="Custom kraft corrugated shipping boxes manufactured by Nivaan Industries" class="hero-photo" loading="eager">
       </div>
     </div>
   </div>
@@ -170,7 +145,7 @@
   <!-- Corrugated wave divider -->
   <div class="section-wave-divider" aria-hidden="true">
     <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,20 C120,40 240,0 360,20 C480,40 600,0 720,20 C840,40 960,0 1080,20 C1200,40 1320,0 1440,20 L1440,40 L0,40 Z" fill="#F7F1E3"/>
+      <path d="M0,20 C120,40 240,0 360,20 C480,40 600,0 720,20 C840,40 960,0 1080,20 C1200,40 1320,0 1440,20 L1440,40 L0,40 Z" fill="#F4EDE0"/>
     </svg>
   </div>
 </section>
@@ -218,17 +193,9 @@
 
     <div class="products-grid">
 
-      <div class="product-card reveal-up" data-color="#B87333">
+      <div class="product-card reveal-up" data-color="#A86428">
         <div class="product-visual">
-          <div class="product-box-wrap">
-            <div class="product-box pb-standard">
-              <div class="pb-face pb-top"></div>
-              <div class="pb-face pb-front">
-                <span class="pb-tag">3-Ply</span>
-              </div>
-              <div class="pb-face pb-side"></div>
-            </div>
-          </div>
+          <img src="images/3ply-standard.jpg" alt="3-Ply Standard B-Flute Corrugated Shipping Box" loading="lazy">
           <div class="product-flute-badge">B-Flute</div>
         </div>
         <div class="product-info">
@@ -242,22 +209,10 @@
         </div>
       </div>
 
-      <div class="product-card reveal-up delay-1" data-color="#1769FF">
+      <div class="product-card reveal-up delay-1" data-color="#2B5B84">
         <div class="product-visual">
-          <div class="product-box-wrap">
-            <div class="product-box pb-heavy">
-              <div class="pb-face pb-top"></div>
-              <div class="pb-face pb-front">
-                <span class="pb-tag">5-Ply</span>
-              </div>
-              <div class="pb-face pb-side">
-                <div class="pb-layers">
-                  <span></span><span></span><span></span><span></span><span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="product-flute-badge" style="background:#1769FF">BC-Flute</div>
+          <img src="images/5ply-heavy.jpg" alt="5-Ply Heavy Duty Double-Wall Corrugated Carton" loading="lazy">
+          <div class="product-flute-badge" style="background:#2B5B84">BC-Flute</div>
         </div>
         <div class="product-info">
           <h3 class="product-name">5-Ply Heavy Duty</h3>
@@ -270,18 +225,10 @@
         </div>
       </div>
 
-      <div class="product-card reveal-up delay-2" data-color="#38B86B">
+      <div class="product-card reveal-up delay-2" data-color="#2F7D5B">
         <div class="product-visual">
-          <div class="product-box-wrap">
-            <div class="product-box pb-mailer">
-              <div class="pb-face pb-top"></div>
-              <div class="pb-face pb-front">
-                <span class="pb-tag">Mailer</span>
-              </div>
-              <div class="pb-face pb-side"></div>
-            </div>
-          </div>
-          <div class="product-flute-badge" style="background:#38B86B">E-Flute</div>
+          <img src="images/ecommerce-mailers.jpg" alt="Die-Cut E-Flute E-commerce Mailer Box" loading="lazy">
+          <div class="product-flute-badge" style="background:#2F7D5B">E-Flute</div>
         </div>
         <div class="product-info">
           <h3 class="product-name">E-commerce Mailers</h3>
@@ -294,23 +241,10 @@
         </div>
       </div>
 
-      <div class="product-card reveal-up delay-3" data-color="#D9B382">
+      <div class="product-card reveal-up delay-3" data-color="#D4B082">
         <div class="product-visual">
-          <div class="product-box-wrap">
-            <div class="product-box pb-pallet">
-              <div class="pb-face pb-top"></div>
-              <div class="pb-face pb-front">
-                <span class="pb-tag">7-Ply</span>
-              </div>
-              <div class="pb-face pb-side">
-                <div class="pb-layers pb-layers-thick">
-                  <span></span><span></span><span></span><span></span><span></span>
-                  <span></span><span></span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="product-flute-badge" style="background:#D9B382;color:#172033">Triple Wall</div>
+          <img src="images/pallet-boxes.jpg" alt="7-Ply Triple-Wall Bulk Corrugated Pallet Box" loading="lazy">
+          <div class="product-flute-badge" style="background:#D4B082;color:#161F30">Triple Wall</div>
         </div>
         <div class="product-info">
           <h3 class="product-name">Pallet Boxes</h3>
@@ -421,7 +355,7 @@
         <div class="step-number">02</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <path d="M4,24 C10,14 16,34 22,24 C28,14 34,34 40,24 C43,19 45,22 46,24" stroke="#B87333" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M4,24 C10,14 16,34 22,24 C28,14 34,34 40,24 C43,19 45,22 46,24" stroke="#A86428" stroke-width="3" fill="none" stroke-linecap="round"/>
           </svg>
         </div>
         <h3>Fluting</h3>
@@ -434,9 +368,9 @@
         <div class="step-number">03</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <rect x="4" y="12" width="40" height="6" rx="1" fill="#D9B382"/>
-            <path d="M4,22 C9,16 14,28 19,22 C24,16 29,28 34,22 C37,18 40,20 44,22" stroke="#B87333" stroke-width="2.5" fill="none"/>
-            <rect x="4" y="30" width="40" height="6" rx="1" fill="#D9B382" opacity="0.7"/>
+            <rect x="4" y="12" width="40" height="6" rx="1" fill="#D4B082"/>
+            <path d="M4,22 C9,16 14,28 19,22 C24,16 29,28 34,22 C37,18 40,20 44,22" stroke="#A86428" stroke-width="2.5" fill="none"/>
+            <rect x="4" y="30" width="40" height="6" rx="1" fill="#D4B082" opacity="0.7"/>
           </svg>
         </div>
         <h3>Corrugated Board</h3>
@@ -449,9 +383,9 @@
         <div class="step-number">04</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <rect x="4" y="8" width="40" height="32" rx="2" fill="#F7F1E3" stroke="#1769FF" stroke-width="2"/>
-            <rect x="10" y="14" width="28" height="4" rx="1" fill="#1769FF" opacity="0.3"/>
-            <rect x="10" y="22" width="20" height="4" rx="1" fill="#B87333" opacity="0.4"/>
+            <rect x="4" y="8" width="40" height="32" rx="2" fill="#F4EDE0" stroke="#2B5B84" stroke-width="2"/>
+            <rect x="10" y="14" width="28" height="4" rx="1" fill="#2B5B84" opacity="0.3"/>
+            <rect x="10" y="22" width="20" height="4" rx="1" fill="#A86428" opacity="0.4"/>
           </svg>
         </div>
         <h3>Printing</h3>
@@ -464,9 +398,9 @@
         <div class="step-number">05</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <path d="M8,8 L40,8 L40,40 L8,40 Z" stroke="#38B86B" stroke-width="2" stroke-dasharray="4 2" fill="none"/>
-            <path d="M16,8 L16,24 M8,24 L24,24" stroke="#38B86B" stroke-width="2"/>
-            <circle cx="36" cy="12" r="4" fill="#38B86B" opacity="0.3"/>
+            <path d="M8,8 L40,8 L40,40 L8,40 Z" stroke="#2F7D5B" stroke-width="2" stroke-dasharray="4 2" fill="none"/>
+            <path d="M16,8 L16,24 M8,24 L24,24" stroke="#2F7D5B" stroke-width="2"/>
+            <circle cx="36" cy="12" r="4" fill="#2F7D5B" opacity="0.3"/>
           </svg>
         </div>
         <h3>Die Cutting</h3>
@@ -479,8 +413,8 @@
         <div class="step-number">06</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <path d="M8,24 L24,8 L40,24" stroke="#B87333" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M14,24 L14,38 L34,38 L34,24" stroke="#D9B382" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8,24 L24,8 L40,24" stroke="#A86428" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14,24 L14,38 L34,38 L34,24" stroke="#D4B082" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </div>
         <h3>Folding</h3>
@@ -493,10 +427,10 @@
         <div class="step-number">07</div>
         <div class="step-icon">
           <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-            <rect x="10" y="18" width="28" height="22" rx="2" fill="#FFFDF7" stroke="#B87333" stroke-width="2"/>
-            <path d="M10,26 L38,26" stroke="#B87333" stroke-width="1.5" stroke-dasharray="3 2"/>
-            <path d="M24,18 L24,12 L18,12" stroke="#D9B382" stroke-width="2" fill="none" stroke-linecap="round"/>
-            <path d="M24,18 L24,12 L30,12" stroke="#D9B382" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <rect x="10" y="18" width="28" height="22" rx="2" fill="#FCF9F2" stroke="#A86428" stroke-width="2"/>
+            <path d="M10,26 L38,26" stroke="#A86428" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <path d="M24,18 L24,12 L18,12" stroke="#D4B082" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M24,18 L24,12 L30,12" stroke="#D4B082" stroke-width="2" fill="none" stroke-linecap="round"/>
           </svg>
         </div>
         <h3>Finished Packaging</h3>
@@ -514,11 +448,11 @@
     <div class="mfg-content reveal-left">
       <div class="section-tag section-tag-light">Manufacturing</div>
       <h2 class="section-title text-white">BUILT FOR SCALE.<br>ENGINEERED FOR<br><span class="accent-orange">CONSISTENCY.</span></h2>
-      <p class="section-sub text-white/70">Every box that leaves our facility passes through a rigorous quality system — designed to deliver consistency at scale.</p>
+      <p class="section-sub section-sub-light">Every box that leaves our facility passes through a rigorous quality system — designed to deliver consistency at scale.</p>
       <div class="mfg-capabilities">
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#B87333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#B87333" stroke-width="2"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="#D49354" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="#D49354" stroke-width="2"/></svg>
           </div>
           <div>
             <h4>Quality Control</h4>
@@ -527,7 +461,7 @@
         </div>
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#38B86B" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="#38B86B" stroke-width="2"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#48A47C" stroke-width="2"/><path d="M3 9h18M9 21V9" stroke="#48A47C" stroke-width="2"/></svg>
           </div>
           <div>
             <h4>Precision Printing</h4>
@@ -536,7 +470,7 @@
         </div>
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#1769FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#5D92C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div>
             <h4>Die Cutting</h4>
@@ -545,7 +479,7 @@
         </div>
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 8l7-5 7 5v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8z" stroke="#FFD43B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 8l7-5 7 5v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8z" stroke="#D9A243" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div>
             <h4>Folding & Assembly</h4>
@@ -554,7 +488,7 @@
         </div>
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="1" y="16" width="22" height="6" rx="1" stroke="#FF6257" stroke-width="2"/><path d="M5 16V10a2 2 0 012-2h10a2 2 0 012 2v6" stroke="#FF6257" stroke-width="2"/><path d="M12 8V4" stroke="#FF6257" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="1" y="16" width="22" height="6" rx="1" stroke="#D4745D" stroke-width="2"/><path d="M5 16V10a2 2 0 012-2h10a2 2 0 012 2v6" stroke="#D4745D" stroke-width="2"/><path d="M12 8V4" stroke="#D4745D" stroke-width="2" stroke-linecap="round"/></svg>
           </div>
           <div>
             <h4>Packing & Dispatch</h4>
@@ -563,7 +497,7 @@
         </div>
         <div class="mfg-cap">
           <div class="mfg-cap-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#D9B382" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#D4B082" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
           <div>
             <h4>ISO 9001:2015 Certified</h4>
@@ -606,115 +540,115 @@
 
           <!-- ── FLOW PATH (dashed ghost) ── -->
           <path d="M 65 80 L 335 80 L 335 200 L 65 200 L 65 320 L 200 320"
-                stroke="rgba(184,115,51,0.2)" stroke-width="2" stroke-dasharray="6 5"
+                stroke="rgba(212,147,84,0.22)" stroke-width="2" stroke-dasharray="6 5"
                 stroke-linecap="round" fill="none"/>
           <!-- Flow path (animated draw) -->
           <path d="M 65 80 L 335 80 L 335 200 L 65 200 L 65 320 L 200 320"
-                stroke="#B87333" stroke-width="2" fill="none" stroke-linecap="round"
-                class="ffg-path-draw" opacity="0.5"/>
+                stroke="#D49354" stroke-width="2" fill="none" stroke-linecap="round"
+                class="ffg-path-draw" opacity="0.55"/>
 
           <!-- ── DIRECTION ARROWS ── -->
           <!-- Row 1 right arrow -->
-          <path d="M 155 73 L 162 80 L 155 87" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M 285 73 L 292 80 L 285 87" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 155 73 L 162 80 L 155 87" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 285 73 L 292 80 L 285 87" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- Descend right side -->
-          <path d="M 328 148 L 335 155 L 342 148" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 328 148 L 335 155 L 342 148" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- Row 2 left arrows -->
-          <path d="M 245 193 L 238 200 L 245 207" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M 115 193 L 108 200 L 115 207" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 245 193 L 238 200 L 245 207" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 115 193 L 108 200 L 115 207" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- Descend left side -->
-          <path d="M 58 268 L 65 275 L 72 268" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 58 268 L 65 275 L 72 268" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- Row 3 right arrow -->
-          <path d="M 125 313 L 132 320 L 125 327" stroke="rgba(184,115,51,0.5)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 125 313 L 132 320 L 125 327" stroke="rgba(212,147,84,0.55)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
           <!-- ══════════════════════════════════
                STATION 01 — PAPER  (65, 80)
                ══════════════════════════════════ -->
           <g transform="translate(65,80)">
-            <circle r="30" fill="rgba(184,115,51,0.1)" stroke="#B87333" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(212,147,84,0.12)" stroke="#D49354" stroke-width="1.5"/>
             <!-- paper roll icon -->
-            <ellipse cx="0" cy="3" rx="11" ry="15" stroke="#B87333" stroke-width="1.5" fill="rgba(184,115,51,0.15)"/>
-            <line x1="-11" y1="3" x2="11" y2="3" stroke="#B87333" stroke-width="1" opacity="0.6"/>
-            <line x1="-11" y1="7" x2="11" y2="7" stroke="#B87333" stroke-width="1" opacity="0.4"/>
-            <circle cx="0" cy="3" r="3" stroke="#B87333" stroke-width="1" fill="rgba(184,115,51,0.3)"/>
+            <ellipse cx="0" cy="3" rx="11" ry="15" stroke="#D49354" stroke-width="1.5" fill="rgba(212,147,84,0.15)"/>
+            <line x1="-11" y1="3" x2="11" y2="3" stroke="#D49354" stroke-width="1" opacity="0.6"/>
+            <line x1="-11" y1="7" x2="11" y2="7" stroke="#D49354" stroke-width="1" opacity="0.4"/>
+            <circle cx="0" cy="3" r="3" stroke="#D49354" stroke-width="1" fill="rgba(212,147,84,0.3)"/>
             <!-- label -->
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">PAPER</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Raw Material</text>
-            <text x="22" y="-22" fill="#B87333" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">01</text>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">PAPER</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Raw Material</text>
+            <text x="22" y="-22" fill="#D49354" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">01</text>
           </g>
 
           <!-- ══════════════════════════════════
                STATION 02 — CORRUGATING  (200, 80)
                ══════════════════════════════════ -->
           <g transform="translate(200,80)">
-            <circle r="30" fill="rgba(23,105,255,0.1)" stroke="#1769FF" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(93,146,194,0.12)" stroke="#5D92C2" stroke-width="1.5"/>
             <!-- wave / flute icon -->
-            <path d="M -16 0 C -11 -10 -6 10 0 0 C 6 -10 11 10 16 0" stroke="#1769FF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-            <line x1="-16" y1="8" x2="16" y2="8" stroke="#1769FF" stroke-width="1" opacity="0.4" stroke-dasharray="3 2"/>
-            <line x1="-16" y1="-8" x2="16" y2="-8" stroke="#1769FF" stroke-width="1" opacity="0.4" stroke-dasharray="3 2"/>
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">CORRUGATING</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Flute Formation</text>
-            <text x="22" y="-22" fill="#1769FF" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">02</text>
+            <path d="M -16 0 C -11 -10 -6 10 0 0 C 6 -10 11 10 16 0" stroke="#5D92C2" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <line x1="-16" y1="8" x2="16" y2="8" stroke="#5D92C2" stroke-width="1" opacity="0.45" stroke-dasharray="3 2"/>
+            <line x1="-16" y1="-8" x2="16" y2="-8" stroke="#5D92C2" stroke-width="1" opacity="0.45" stroke-dasharray="3 2"/>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">CORRUGATING</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Flute Formation</text>
+            <text x="22" y="-22" fill="#5D92C2" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">02</text>
           </g>
 
           <!-- ══════════════════════════════════
                STATION 03 — LAMINATION  (335, 80)
                ══════════════════════════════════ -->
           <g transform="translate(335,80)">
-            <circle r="30" fill="rgba(56,184,107,0.1)" stroke="#38B86B" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(72,164,124,0.12)" stroke="#48A47C" stroke-width="1.5"/>
             <!-- layers icon -->
-            <rect x="-14" y="-10" width="28" height="6" rx="1.5" stroke="#38B86B" stroke-width="1.5" fill="rgba(56,184,107,0.2)"/>
-            <path d="M -14 0 C -9 -5 -4 5 0 0 C 4 -5 9 5 14 0" stroke="#38B86B" stroke-width="1.5" fill="none"/>
-            <rect x="-14" y="4" width="28" height="6" rx="1.5" stroke="#38B86B" stroke-width="1.5" fill="rgba(56,184,107,0.2)"/>
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">LAMINATION</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Board Bonding</text>
-            <text x="22" y="-22" fill="#38B86B" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">03</text>
+            <rect x="-14" y="-10" width="28" height="6" rx="1.5" stroke="#48A47C" stroke-width="1.5" fill="rgba(72,164,124,0.2)"/>
+            <path d="M -14 0 C -9 -5 -4 5 0 0 C 4 -5 9 5 14 0" stroke="#48A47C" stroke-width="1.5" fill="none"/>
+            <rect x="-14" y="4" width="28" height="6" rx="1.5" stroke="#48A47C" stroke-width="1.5" fill="rgba(72,164,124,0.2)"/>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">LAMINATION</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Board Bonding</text>
+            <text x="22" y="-22" fill="#48A47C" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">03</text>
           </g>
 
           <!-- ══════════════════════════════════
                STATION 04 — PRINTING  (335, 200)
                ══════════════════════════════════ -->
           <g transform="translate(335,200)">
-            <circle r="30" fill="rgba(255,212,59,0.1)" stroke="#FFD43B" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(217,162,67,0.12)" stroke="#D9A243" stroke-width="1.5"/>
             <!-- printer icon -->
-            <rect x="-14" y="-6" width="28" height="16" rx="3" stroke="#FFD43B" stroke-width="1.5" fill="rgba(255,212,59,0.1)"/>
-            <rect x="-8" y="-13" width="16" height="7" rx="1" stroke="#FFD43B" stroke-width="1.5" fill="rgba(255,212,59,0.15)"/>
-            <line x1="-8" y1="3" x2="8" y2="3" stroke="#FFD43B" stroke-width="1.2"/>
-            <line x1="-8" y1="6" x2="4" y2="6" stroke="#FFD43B" stroke-width="1.2"/>
-            <circle cx="9" cy="-1" r="3" fill="rgba(255,212,59,0.3)" stroke="#FFD43B" stroke-width="1"/>
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">PRINTING</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Branding &amp; Info</text>
-            <text x="22" y="-22" fill="#FFD43B" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">04</text>
+            <rect x="-14" y="-6" width="28" height="16" rx="3" stroke="#D9A243" stroke-width="1.5" fill="rgba(217,162,67,0.1)"/>
+            <rect x="-8" y="-13" width="16" height="7" rx="1" stroke="#D9A243" stroke-width="1.5" fill="rgba(217,162,67,0.15)"/>
+            <line x1="-8" y1="3" x2="8" y2="3" stroke="#D9A243" stroke-width="1.2"/>
+            <line x1="-8" y1="6" x2="4" y2="6" stroke="#D9A243" stroke-width="1.2"/>
+            <circle cx="9" cy="-1" r="3" fill="rgba(217,162,67,0.3)" stroke="#D9A243" stroke-width="1"/>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">PRINTING</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Branding &amp; Info</text>
+            <text x="22" y="-22" fill="#D9A243" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">04</text>
           </g>
 
           <!-- ══════════════════════════════════
                STATION 05 — DIE CUTTING  (200, 200)
                ══════════════════════════════════ -->
           <g transform="translate(200,200)">
-            <circle r="30" fill="rgba(255,98,87,0.1)" stroke="#FF6257" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(212,116,93,0.12)" stroke="#D4745D" stroke-width="1.5"/>
             <!-- cutting icon -->
-            <rect x="-14" y="-12" width="28" height="24" rx="2" stroke="#FF6257" stroke-width="1" fill="rgba(255,98,87,0.08)" stroke-dasharray="4 3"/>
-            <path d="M -12 -10 L 12 10" stroke="#FF6257" stroke-width="2" stroke-linecap="round"/>
-            <path d="M -12 10 L 12 -10" stroke="#FF6257" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="-14" cy="-12" r="3.5" stroke="#FF6257" stroke-width="1.5" fill="none"/>
-            <circle cx="14" cy="-12" r="3.5" stroke="#FF6257" stroke-width="1.5" fill="none"/>
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">DIE CUTTING</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Precision Cutting</text>
-            <text x="22" y="-22" fill="#FF6257" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">05</text>
+            <rect x="-14" y="-12" width="28" height="24" rx="2" stroke="#D4745D" stroke-width="1" fill="rgba(212,116,93,0.08)" stroke-dasharray="4 3"/>
+            <path d="M -12 -10 L 12 10" stroke="#D4745D" stroke-width="2" stroke-linecap="round"/>
+            <path d="M -12 10 L 12 -10" stroke="#D4745D" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="-14" cy="-12" r="3.5" stroke="#D4745D" stroke-width="1.5" fill="none"/>
+            <circle cx="14" cy="-12" r="3.5" stroke="#D4745D" stroke-width="1.5" fill="none"/>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">DIE CUTTING</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Precision Cutting</text>
+            <text x="22" y="-22" fill="#D4745D" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">05</text>
           </g>
 
           <!-- ══════════════════════════════════
                STATION 06 — FOLDING  (65, 200)
                ══════════════════════════════════ -->
           <g transform="translate(65,200)">
-            <circle r="30" fill="rgba(217,179,130,0.12)" stroke="#D9B382" stroke-width="1.5"/>
+            <circle r="30" fill="rgba(212,176,130,0.12)" stroke="#D4B082" stroke-width="1.5"/>
             <!-- fold icon -->
-            <rect x="-14" y="-10" width="28" height="20" rx="2" stroke="#D9B382" stroke-width="1.5" fill="rgba(217,179,130,0.1)"/>
-            <line x1="0" y1="-10" x2="0" y2="10" stroke="#D9B382" stroke-width="1.5" stroke-dasharray="3 2"/>
-            <path d="M 4 -6 L 14 0 L 4 6" stroke="#D9B382" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.85)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">FOLDING</text>
-            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Box Forming</text>
-            <text x="22" y="-22" fill="#D9B382" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">06</text>
+            <rect x="-14" y="-10" width="28" height="20" rx="2" stroke="#D4B082" stroke-width="1.5" fill="rgba(212,176,130,0.1)"/>
+            <line x1="0" y1="-10" x2="0" y2="10" stroke="#D4B082" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <path d="M 4 -6 L 14 0 L 4 6" stroke="#D4B082" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <text y="52" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="9.5" font-weight="700" font-family="'Plus Jakarta Sans',system-ui">FOLDING</text>
+            <text y="63" text-anchor="middle" fill="rgba(255,255,255,0.62)" font-size="7.5" font-family="'Plus Jakarta Sans',system-ui">Box Forming</text>
+            <text x="22" y="-22" fill="#D4B082" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">06</text>
           </g>
 
           <!-- ══════════════════════════════════
@@ -722,41 +656,41 @@
                ══════════════════════════════════ -->
           <g transform="translate(200,320)">
             <!-- pulsing outer ring -->
-            <circle r="36" fill="rgba(184,115,51,0.07)" stroke="#B87333" stroke-width="1" stroke-dasharray="4 4" class="ffg-pulse-ring"/>
-            <circle r="30" fill="rgba(184,115,51,0.14)" stroke="#B87333" stroke-width="2" filter="url(#fg-glow)"/>
+            <circle r="36" fill="rgba(212,147,84,0.08)" stroke="#D49354" stroke-width="1" stroke-dasharray="4 4" class="ffg-pulse-ring"/>
+            <circle r="30" fill="rgba(212,147,84,0.14)" stroke="#D49354" stroke-width="2" filter="url(#fg-glow)"/>
             <!-- box icon -->
-            <rect x="-15" y="-12" width="30" height="24" rx="3" stroke="#B87333" stroke-width="2" fill="rgba(184,115,51,0.2)"/>
-            <line x1="-15" y1="-2" x2="15" y2="-2" stroke="#B87333" stroke-width="1.5"/>
-            <path d="M -6 -12 L -6 -17 L 6 -17 L 6 -12" stroke="#B87333" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="-15" y="-12" width="30" height="24" rx="3" stroke="#D49354" stroke-width="2" fill="rgba(212,147,84,0.2)"/>
+            <line x1="-15" y1="-2" x2="15" y2="-2" stroke="#D49354" stroke-width="1.5"/>
+            <path d="M -6 -12 L -6 -17 L 6 -17 L 6 -12" stroke="#D49354" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             <!-- checkmark -->
-            <path d="M -7 5 L -2 10 L 9 -1" stroke="#38B86B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M -7 5 L -2 10 L 9 -1" stroke="#48A47C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
             <text y="52" text-anchor="middle" fill="white" font-size="10" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">FINISHED BOX</text>
-            <text y="64" text-anchor="middle" fill="#B87333" font-size="8.5" font-weight="600" font-family="'Plus Jakarta Sans',system-ui">Ready for Dispatch ✓</text>
-            <text x="23" y="-26" fill="#38B86B" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">07</text>
+            <text y="64" text-anchor="middle" fill="#D49354" font-size="8.5" font-weight="600" font-family="'Plus Jakarta Sans',system-ui">Ready for Dispatch ✓</text>
+            <text x="23" y="-26" fill="#48A47C" font-size="8" font-weight="800" font-family="'Plus Jakarta Sans',system-ui">07</text>
           </g>
 
           <!-- ── ANIMATED TRAVELING BOXES (animateMotion + mpath) ── -->
           <!-- Box 1 — kraft brown -->
-          <rect width="14" height="11" rx="2" fill="#B87333" opacity="0.95">
+          <rect width="14" height="11" rx="2" fill="#D49354" opacity="0.95">
             <animateMotion dur="7s" repeatCount="indefinite" rotate="auto">
               <mpath href="#fp"/>
             </animateMotion>
           </rect>
-          <!-- Box 2 — blue -->
-          <rect width="14" height="11" rx="2" fill="#1769FF" opacity="0.8">
+          <!-- Box 2 — steel blue -->
+          <rect width="14" height="11" rx="2" fill="#5D92C2" opacity="0.85">
             <animateMotion dur="7s" begin="2.3s" repeatCount="indefinite" rotate="auto">
               <mpath href="#fp"/>
             </animateMotion>
           </rect>
-          <!-- Box 3 — green -->
-          <rect width="14" height="11" rx="2" fill="#38B86B" opacity="0.8">
+          <!-- Box 3 — forest green -->
+          <rect width="14" height="11" rx="2" fill="#48A47C" opacity="0.85">
             <animateMotion dur="7s" begin="4.6s" repeatCount="indefinite" rotate="auto">
               <mpath href="#fp"/>
             </animateMotion>
           </rect>
 
           <!-- ── SECTION TITLE INSIDE SVG ── -->
-          <text x="200" y="395" text-anchor="middle" fill="rgba(255,255,255,0.2)" font-size="8" font-weight="600" letter-spacing="3" font-family="'Plus Jakarta Sans',system-ui">NIVAAN INDUSTRIES · MANUFACTURING FLOW</text>
+          <text x="200" y="395" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-size="8" font-weight="600" letter-spacing="3" font-family="'Plus Jakarta Sans',system-ui">NIVAAN INDUSTRIES · MANUFACTURING FLOW</text>
         </svg>
       </div>
     </div>
@@ -766,7 +700,7 @@
 <!-- =====================================================================
      INDUSTRIES
      ===================================================================== -->
-<section id="industries" class="section-paper">
+<section id="industries" class="section-paper industries-section">
   <div class="container">
     <div class="section-header reveal-up">
       <div class="section-tag">Who We Serve</div>
@@ -775,7 +709,7 @@
     </div>
 
     <div class="industries-grid">
-      <div class="industry-card reveal-up" style="--ind-color:#B87333">
+      <div class="industry-card reveal-up" style="--ind-color:#A86428">
         <div class="industry-icon-wrap">
           <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path d="M6 8h24l-3 14H9L6 8z" stroke="var(--ind-color)" stroke-width="2" stroke-linejoin="round" fill="none"/><circle cx="13" cy="27" r="2" fill="var(--ind-color)"/><circle cx="23" cy="27" r="2" fill="var(--ind-color)"/><path d="M3 5h2l1 3" stroke="var(--ind-color)" stroke-width="2" stroke-linecap="round"/></svg>
         </div>
@@ -788,7 +722,7 @@
         <div class="industry-corner-accent" aria-hidden="true"></div>
       </div>
 
-      <div class="industry-card reveal-up delay-1" style="--ind-color:#1769FF">
+      <div class="industry-card reveal-up delay-1" style="--ind-color:#2B5B84">
         <div class="industry-icon-wrap">
           <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="10" width="28" height="20" rx="2" stroke="var(--ind-color)" stroke-width="2" fill="none"/><path d="M4 16h28M12 10V8a2 2 0 014 0v2M20 10V8a2 2 0 014 0v2" stroke="var(--ind-color)" stroke-width="2" stroke-linecap="round"/></svg>
         </div>
@@ -801,7 +735,7 @@
         <div class="industry-corner-accent" aria-hidden="true"></div>
       </div>
 
-      <div class="industry-card reveal-up delay-2" style="--ind-color:#38B86B">
+      <div class="industry-card reveal-up delay-2" style="--ind-color:#2F7D5B">
         <div class="industry-icon-wrap">
           <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><rect x="4" y="6" width="28" height="20" rx="2" stroke="var(--ind-color)" stroke-width="2" fill="none"/><rect x="12" y="26" width="12" height="4" stroke="var(--ind-color)" stroke-width="2" fill="none"/><path d="M8 30h20" stroke="var(--ind-color)" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="16" r="5" stroke="var(--ind-color)" stroke-width="2" fill="none"/></svg>
         </div>
@@ -814,7 +748,7 @@
         <div class="industry-corner-accent" aria-hidden="true"></div>
       </div>
 
-      <div class="industry-card reveal-up delay-3" style="--ind-color:#FFD43B">
+      <div class="industry-card reveal-up delay-3" style="--ind-color:#C68B2C">
         <div class="industry-icon-wrap">
           <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><path d="M18 4l3 7h7l-5.5 4.5 2 7L18 19l-6.5 3.5 2-7L8 11h7l3-7z" stroke="var(--ind-color)" stroke-width="2" stroke-linejoin="round" fill="none"/></svg>
         </div>
@@ -925,20 +859,10 @@
       <!-- Live box preview -->
       <div class="builder-preview reveal-right">
         <div class="preview-label">Live Preview</div>
-        <div class="preview-scene">
-          <div class="preview-box-3d" id="preview-box">
-            <div class="preview-face preview-top"></div>
-            <div class="preview-face preview-front">
-              <span class="preview-dim-label" id="dim-label-front">400 × 250</span>
-            </div>
-            <div class="preview-face preview-right">
-              <span class="preview-dim-label preview-dim-side" id="dim-label-side">300 × 250</span>
-            </div>
-            <div class="preview-face preview-left"></div>
-            <div class="preview-face preview-bottom"></div>
-            <div class="preview-face preview-back"></div>
-          </div>
-          <div class="preview-shadow"></div>
+        <div class="preview-photo-card">
+          <img id="preview-photo" src="images/5ply-heavy.jpg" alt="5-Ply Double Wall corrugated box preview" loading="lazy">
+          <span class="preview-ply-badge" id="preview-ply-badge">5-Ply · BC-Flute</span>
+          <span class="preview-dims-badge" id="preview-dims-badge">400 × 300 × 250 mm</span>
         </div>
         <div class="preview-info">
           <span id="preview-board-label">5-Ply Double Wall</span>
@@ -959,17 +883,17 @@
       <div class="sus-visual reveal-left" aria-hidden="true">
         <div class="sus-circle-anim">
           <svg viewBox="0 0 200 200" class="sus-circle-svg">
-            <circle cx="100" cy="100" r="80" stroke="#38B86B" stroke-width="2" stroke-dasharray="8 6" fill="none" class="sus-ring"/>
-            <circle cx="100" cy="100" r="60" stroke="#38B86B" stroke-width="1" fill="rgba(56,184,107,0.08)"/>
-            <path d="M100,50 C120,50 140,70 140,100 C140,130 120,150 100,150 C80,150 60,130 60,100 C60,70 80,50 100,50" stroke="#38B86B" stroke-width="2" fill="none" stroke-linecap="round" class="sus-leaf"/>
-            <path d="M75,120 Q100,90 125,120" stroke="#38B86B" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="100" cy="100" r="80" stroke="#2F7D5B" stroke-width="2" stroke-dasharray="8 6" fill="none" class="sus-ring"/>
+            <circle cx="100" cy="100" r="60" stroke="#2F7D5B" stroke-width="1" fill="rgba(47,125,91,0.08)"/>
+            <path d="M100,50 C120,50 140,70 140,100 C140,130 120,150 100,150 C80,150 60,130 60,100 C60,70 80,50 100,50" stroke="#2F7D5B" stroke-width="2" fill="none" stroke-linecap="round" class="sus-leaf"/>
+            <path d="M75,120 Q100,90 125,120" stroke="#2F7D5B" stroke-width="2" fill="none" stroke-linecap="round"/>
             <!-- Circular arrows -->
-            <path d="M100,25 A75,75 0 0,1 175,100" stroke="#38B86B" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrowhead)"/>
-            <path d="M175,100 A75,75 0 0,1 100,175" stroke="#38B86B" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
-            <path d="M100,175 A75,75 0 0,1 25,100" stroke="#38B86B" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.3"/>
+            <path d="M100,25 A75,75 0 0,1 175,100" stroke="#2F7D5B" stroke-width="3" fill="none" stroke-linecap="round" marker-end="url(#arrowhead)"/>
+            <path d="M175,100 A75,75 0 0,1 100,175" stroke="#2F7D5B" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+            <path d="M100,175 A75,75 0 0,1 25,100" stroke="#2F7D5B" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.3"/>
             <defs>
               <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
-                <path d="M0,0 L8,4 L0,8 Z" fill="#38B86B"/>
+                <path d="M0,0 L8,4 L0,8 Z" fill="#2F7D5B"/>
               </marker>
             </defs>
           </svg>
@@ -1085,17 +1009,19 @@
           <textarea id="f-details" name="details" rows="4" class="form-textarea" placeholder="Dimensions, board type, print requirements, specific packaging specs..."></textarea>
         </div>
         <div class="form-submit-row">
-          <button type="submit" class="btn-primary btn-lg btn-submit" id="quote-submit" data-channel="whatsapp">
-            <span class="btn-text">SEND ENQUIRY ON WHATSAPP</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <button type="submit" class="btn-outline btn-lg btn-submit" data-channel="email">
-            EMAIL ENQUIRY TO SALES
-          </button>
+          <div class="form-submit-actions">
+            <button type="submit" class="btn-primary btn-lg btn-submit" id="quote-submit" data-channel="whatsapp">
+              <span class="btn-text">SEND ENQUIRY ON WHATSAPP</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="submit" class="btn-outline btn-lg btn-submit" data-channel="email">
+              EMAIL ENQUIRY TO SALES
+            </button>
+          </div>
           <p class="form-note">WhatsApp opens with your message ready; on a computer, sign in to WhatsApp Web and press Send. Email opens a prefilled message to sales@nivaanindustries.com.</p>
         </div>
         <div class="form-success hidden" id="form-success">
-          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#38B86B" stroke-width="2"/><path d="M15 24l6 6 12-12" stroke="#38B86B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="#2F7D5B" stroke-width="2"/><path d="M15 24l6 6 12-12" stroke="#2F7D5B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <h3>Thank you!</h3>
           <p>Your B2B quote request has been received. NIVAAN INDUSTRIES will be in touch shortly.</p>
         </div>
@@ -1117,16 +1043,11 @@
 <section class="contact-cta-section">
   <div class="container">
     <div class="contact-cta-inner reveal-up">
-      <div class="cta-box-visual" aria-hidden="true">
-        <div class="cta-big-box">
-          <div class="cta-box-face cta-box-top"></div>
-          <div class="cta-box-face cta-box-front">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" opacity="0.3">
-              <path d="M15 30h30M30 15v30" stroke="white" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="cta-box-face cta-box-side"></div>
+      <div class="cta-3d-wrap">
+        <div id="cta-3d-container" class="cta-3d-container">
+          <img id="cta-3d-fallback" src="images/cta-box.jpg" alt="Heavy-duty kraft corrugated box" class="cta-photo" loading="lazy">
         </div>
+        <div class="cta-3d-hint">Drag to rotate 360°</div>
       </div>
       <h2 class="cta-headline">LET'S BUILD<br>SOMETHING STRONG.</h2>
       <p class="cta-sub">Get a B2B quote or speak directly with the Nivaan Industries team about your packaging needs.</p>
@@ -1148,7 +1069,7 @@
       <a href="#hero" class="nav-logo footer-logo" aria-label="Nivaan Industries">
         <div class="logo-mark">
           <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
-            <rect width="32" height="32" rx="6" fill="#B87333"/>
+            <rect width="32" height="32" rx="6" fill="#A86428"/>
             <path d="M6 22 L16 10 L26 22" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
             <path d="M10 22 L16 14 L22 22" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.6"/>
           </svg>
@@ -1198,12 +1119,13 @@
     <p>&copy; 2024 NIVAAN INDUSTRIES. All rights reserved.</p>
     <div class="footer-wave" aria-hidden="true">
       <svg viewBox="0 0 300 20" preserveAspectRatio="none">
-        <path d="M0,10 C37.5,0 75,20 112.5,10 C150,0 187.5,20 225,10 C262.5,0 281.25,15 300,10" stroke="#B87333" stroke-width="1.5" fill="none" opacity="0.4"/>
+        <path d="M0,10 C37.5,0 75,20 112.5,10 C150,0 187.5,20 225,10 C262.5,0 281.25,15 300,10" stroke="#D49354" stroke-width="1.5" fill="none" opacity="0.45"/>
       </svg>
     </div>
   </div>
 </footer>
 
 <script src="app.js"></script>
+<script type="module" src="cta-3d.js"></script>
 </body>
 </html>
